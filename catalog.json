@@ -114,6 +114,29 @@
       "audience": [],
       "releases": [
         {
+          "version": "0.21.0",
+          "date": "2026-12-06T16:02:58.8493607+00:00",
+          "notes": "Pray and Pay 0.21.0 : des événements selon ta voie\n- 27 nouveaux événements : 9 du saint, 9 du parrain, 9 du démon (après un premier pacte), dont des combats et des exorcismes.\n- Plus tu tiens de quartiers par la foi ou par le crime, ou plus tu es corrompu, plus les événements de ta voie tombent souvent.\n- Équilibrage : les œuvres de charité plaisent à l'équipe, la payer en argent propre ne la fâche plus, miracles plus rapprochés ; le parrain un peu freiné.\n",
+          "packages": [
+            {
+              "platform": "windows",
+              "url": "https://github.com/Tomas-Arthur/platypus-catalog/releases/download/plan-z-v0.21.0/plan-z-0.21.0-windows.zip",
+              "sha256": "eb5756c4c30d858ed26ad73f37c708ff7261ca216ab94b755ae40114204749b3",
+              "size": 101357660,
+              "exe": "PlanZ.exe",
+              "args": ""
+            },
+            {
+              "platform": "linux",
+              "url": "https://github.com/Tomas-Arthur/platypus-catalog/releases/download/plan-z-v0.21.0/plan-z-0.21.0-linux.zip",
+              "sha256": "3c1e854d11d4d61ca1c80e36305ff32052e0f74c22919e28248b15e1691636a5",
+              "size": 90619123,
+              "exe": "PlanZ.x86_64",
+              "args": ""
+            }
+          ]
+        },
+        {
           "version": "0.20.0",
           "date": "2026-11-29T15:00:40.4296694+00:00",
           "notes": "Pray and Pay 0.20.0 : la ville, les actes et les touches\n- La carte refaite : boulevards et réverbères, mer et bateaux, faubourgs, champs et bois, brume sur les quartiers fermés.\n- Le soleil suit l'heure (nuit avec réverbères allumés) ; voitures, passants, mouettes, fumée des usines. La partie commence à 7 h.\n- Actes : 4 quartiers par acte ; on passe en tenant les deux tiers des quartiers ouverts à 65 d'influence, quand on veut (plus de délai).\n- Interface allégée en combat, exorcisme, sermon, défense et église.\n- Menu Options : le son et toutes les touches modifiables.\n",
