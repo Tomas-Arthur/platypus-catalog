@@ -114,6 +114,29 @@
       "audience": [],
       "releases": [
         {
+          "version": "0.22.0",
+          "date": "2026-12-09T17:06:03.8179362+00:00",
+          "notes": "Pray and Pay 0.22.0 : trois tailles de ville\n- « Nouvelle partie » demande la taille : petite (12 quartiers, comme avant), moyenne (18) ou grande (24). Mêmes 3 actes, les objectifs suivent la taille.\n- 12 nouveaux quartiers : Calvaire, Halles, Docks, Hôpital, Parc, Gare de triage, Caserne, Quartier italien, Canal, Tanneries, Lycée, Faubourg Saint-Jean.\n- La canonisation se propose au lieu de s'imposer : tu peux décliner (le Vatican redemande 4 semaines plus tard).\n- Pendant la guerre, le prix du maire suit la taille de la ville.\n",
+          "packages": [
+            {
+              "platform": "windows",
+              "url": "https://github.com/Tomas-Arthur/platypus-catalog/releases/download/plan-z-v0.22.0/plan-z-0.22.0-windows.zip",
+              "sha256": "54c18cd944a01db2cfdbadac6ee9027aab2688c8ebbd6dc10db5ea8adaaf16c7",
+              "size": 101361364,
+              "exe": "PlanZ.exe",
+              "args": ""
+            },
+            {
+              "platform": "linux",
+              "url": "https://github.com/Tomas-Arthur/platypus-catalog/releases/download/plan-z-v0.22.0/plan-z-0.22.0-linux.zip",
+              "sha256": "c2bb35327334e4d28f902c76d6d26bd94fb7d068bcbacd2e16051c5b14766702",
+              "size": 90622852,
+              "exe": "PlanZ.x86_64",
+              "args": ""
+            }
+          ]
+        },
+        {
           "version": "0.21.0",
           "date": "2026-12-06T16:02:58.8493607+00:00",
           "notes": "Pray and Pay 0.21.0 : des événements selon ta voie\n- 27 nouveaux événements : 9 du saint, 9 du parrain, 9 du démon (après un premier pacte), dont des combats et des exorcismes.\n- Plus tu tiens de quartiers par la foi ou par le crime, ou plus tu es corrompu, plus les événements de ta voie tombent souvent.\n- Équilibrage : les œuvres de charité plaisent à l'équipe, la payer en argent propre ne la fâche plus, miracles plus rapprochés ; le parrain un peu freiné.\n",
