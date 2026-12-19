@@ -482,6 +482,20 @@
           ]
         }
       ]
+    },
+    {
+      "id": "cooking-island",
+      "name": "Cooking Island",
+      "description": "Un chef chasse des monstres-fruits et légumes sur une île : combats au tour par tour, puis cuisine-les ou adopte-les dans ton ranch.",
+      "kind": "game",
+      "icon": "images/cooking-island-icon.png",
+      "cover": "images/cooking-island-cover.png",
+      "covers": [],
+      "accent": "#D9692E",
+      "category": "ia",
+      "surveys": [],
+      "audience": [],
+      "releases": []
     }
   ],
   "launcher": {
