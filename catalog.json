@@ -495,7 +495,31 @@
       "category": "ia",
       "surveys": [],
       "audience": [],
-      "releases": []
+      "releases": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-19T15:57:39.947927+00:00",
+          "notes": "Première version !\n- Combats au tour par tour contre 31 monstres et boss : cuisine-les ou capture-les.\n- Ranch, recettes, maison et cuisine à aménager, grottes.\n- 4 îles à découvrir en bateau.\n- Crée ton chef à ton image.",
+          "packages": [
+            {
+              "platform": "windows",
+              "url": "https://github.com/Tomas-Arthur/platypus-catalog/releases/download/cooking-island-v0.1.0/cooking-island-0.1.0-windows.zip",
+              "sha256": "7b07ebd243ceefb0086cfd65f93c76bbca96cdfafd73050fb6dcbe914a642b9d",
+              "size": 52649530,
+              "exe": "CookingIsland.exe",
+              "args": ""
+            },
+            {
+              "platform": "linux",
+              "url": "https://github.com/Tomas-Arthur/platypus-catalog/releases/download/cooking-island-v0.1.0/cooking-island-0.1.0-linux.zip",
+              "sha256": "0d253b1fcaf94d3be7b5de11f81fe69de43060a5802371d619401b0359a6a109",
+              "size": 42609803,
+              "exe": "CookingIsland.x86_64",
+              "args": ""
+            }
+          ]
+        }
+      ]
     }
   ],
   "launcher": {
