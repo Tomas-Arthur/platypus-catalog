@@ -114,6 +114,29 @@
       "audience": [],
       "releases": [
         {
+          "version": "0.23.0",
+          "date": "2026-12-19T10:56:56.1506955+00:00",
+          "notes": "Le jeu change de tête.\n\n- La ville : tous les bâtiments sont refaits, avec bien plus de détails (41 modèles).\n- L'église : nouveaux meubles, vitraux et retable. Et si tu tournes mal, elle change avec toi.\n- Les combats : personnages, caisses, fûts, tables de poker, sols et murs refaits, avec trois ambiances de lieux.\n- La voie du démon : lave, quartiers en flammes, présages, et une interface à ses couleurs.\n- Les balles partent enfin du bout du canon et vont vers le curseur. À bout portant, elles touchent (les leurs aussi).\n- Le jeu est aussi plus fluide sur la carte.\n\nLes sauvegardes sont conservées.\n",
+          "packages": [
+            {
+              "platform": "windows",
+              "url": "https://github.com/Tomas-Arthur/platypus-catalog/releases/download/plan-z-v0.23.0/plan-z-0.23.0-windows.zip",
+              "sha256": "ed6829a685b6ca302b0f03e804cb4bcc4b1a16f085da6ec4a1fdcd59267acc30",
+              "size": 107650562,
+              "exe": "PlanZ.exe",
+              "args": ""
+            },
+            {
+              "platform": "linux",
+              "url": "https://github.com/Tomas-Arthur/platypus-catalog/releases/download/plan-z-v0.23.0/plan-z-0.23.0-linux.zip",
+              "sha256": "ffae6f62753880dc0682ece338755c32a3e36a9674b3ce5e6df70af6e3604394",
+              "size": 96912042,
+              "exe": "PlanZ.x86_64",
+              "args": ""
+            }
+          ]
+        },
+        {
           "version": "0.22.0",
           "date": "2026-12-09T17:06:03.8179362+00:00",
           "notes": "Pray and Pay 0.22.0 : trois tailles de ville\n- « Nouvelle partie » demande la taille : petite (12 quartiers, comme avant), moyenne (18) ou grande (24). Mêmes 3 actes, les objectifs suivent la taille.\n- 12 nouveaux quartiers : Calvaire, Halles, Docks, Hôpital, Parc, Gare de triage, Caserne, Quartier italien, Canal, Tanneries, Lycée, Faubourg Saint-Jean.\n- La canonisation se propose au lieu de s'imposer : tu peux décliner (le Vatican redemande 4 semaines plus tard).\n- Pendant la guerre, le prix du maire suit la taille de la ville.\n",
