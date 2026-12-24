@@ -520,6 +520,29 @@
       "audience": [],
       "releases": [
         {
+          "version": "0.2.0",
+          "date": "2026-12-24T21:49:31.7173055+00:00",
+          "notes": "Ta maison se bâtit mur par mur, cuisine comprise.\nDe vrais villages sur chaque île.\nRanch : un menu pour gérer tes monstres, et des enclos à bâtir (place et habitat).\nIcônes dessinées pour les ingrédients, plats, ustensiles et protections.\nAnimations de combat.\nNouvel outil : la hache, pour couper du bois.",
+          "packages": [
+            {
+              "platform": "windows",
+              "url": "https://github.com/Tomas-Arthur/platypus-catalog/releases/download/cooking-island-v0.2.0/cooking-island-0.2.0-windows.zip",
+              "sha256": "1159b5268c0778fb3cb0adab02fe199fd963bfbbce15d7b2bfc8e7a857bd7910",
+              "size": 54763459,
+              "exe": "CookingIsland.exe",
+              "args": ""
+            },
+            {
+              "platform": "linux",
+              "url": "https://github.com/Tomas-Arthur/platypus-catalog/releases/download/cooking-island-v0.2.0/cooking-island-0.2.0-linux.zip",
+              "sha256": "9faf6d2d240cd5ae51e23402b31f3f5c4760cfdb478993d4bb9d773e8229b2f7",
+              "size": 44724569,
+              "exe": "CookingIsland.x86_64",
+              "args": ""
+            }
+          ]
+        },
+        {
           "version": "0.1.0",
           "date": "2026-12-19T15:57:39.947927+00:00",
           "notes": "Première version !\n- Combats au tour par tour contre 31 monstres et boss : cuisine-les ou capture-les.\n- Ranch, recettes, maison et cuisine à aménager, grottes.\n- 4 îles à découvrir en bateau.\n- Crée ton chef à ton image.",
