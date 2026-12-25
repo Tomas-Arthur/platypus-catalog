@@ -12,6 +12,29 @@
       "audience": [],
       "releases": [
         {
+          "version": "0.25.0",
+          "date": "2026-12-25T15:52:34.4015003+00:00",
+          "notes": "Salle d'essai des gadgets à gauche du départ : tous les gadgets gratuits pour s'entraîner.\nLunettes : vision nocturne et infrarouge (gardes à travers les murs, lasers cachés), traces de pas, nuits plus noires.\nGadget visible dans la main, couleurs différentes si deux voleurs ont la même tenue.\nNouveau modèle de caméra, lampes plus belles, la lumière ne passe plus à travers les murs, option Ombres précises / rapides.\nCorrigé : déplacements de travers après le parcours, texte coupé sur la table.\n",
+          "packages": [
+            {
+              "platform": "windows",
+              "url": "https://github.com/Tomas-Arthur/platypus-catalog/releases/download/robbery-101-v0.25.0/robbery-101-0.25.0-windows.zip",
+              "sha256": "ac5d65202cc5119e2d67abd344d0768583e2125c1bc7be93ab449110150b3243",
+              "size": 84976022,
+              "exe": "Robbery101.exe",
+              "args": ""
+            },
+            {
+              "platform": "linux",
+              "url": "https://github.com/Tomas-Arthur/platypus-catalog/releases/download/robbery-101-v0.25.0/robbery-101-0.25.0-linux.zip",
+              "sha256": "d6f511a16317f2591edff220e322e97e5b85a4781b50e96680120aac0b8ec8eb",
+              "size": 74139325,
+              "exe": "Robbery101.x86_64",
+              "args": ""
+            }
+          ]
+        },
+        {
           "version": "0.24.0",
           "date": "2026-12-24T13:22:45.1970145+00:00",
           "notes": "Table à plans en maquette 3D : feutres, tableau blanc, plan sur Tab en mission.\nInventaire : stock de gadgets à la planque, sac de 3 cases rempli à la table, gadgets actifs perdus après usage.\nMini-jeux : goupilles, point sensible, cadran des coffres, grille de conduit à dévisser.\nGardes, effets, score et gains, cartes agrandies.\nOptions d'écran : mode, résolution, rendu 3D, images par seconde, taille de l'interface.",
