@@ -12,6 +12,29 @@
       "audience": [],
       "releases": [
         {
+          "version": "0.27.0",
+          "date": "2026-12-26T21:44:04.6562055+00:00",
+          "notes": "Tutoriel lisible : une seule étape à la fois, en haut de l'écran ([H] la cache).\nGarages : vraie porte de garage qui s'ouvre (E maintenu) et voiture garée avec de la place autour.\nMoins de gardes dans les premiers niveaux.\nNouveaux mini-jeux : « main sûre » pour les goupilles, « cliquet en rythme » pour les aérations.\nCrochetage redessiné : on voit la goupille et le crochet.\nCoffres et objectifs avec les nouveaux modèles (coffre-fort qui s'ouvre, trésors selon le lieu).\nGadgets mieux placés en main et sur le front.\nMagasin : un seul comptoir.\nViser avec le brouilleur, le leurre et la pince : un appui met en joue, clic gauche tire, clic droit annule.\n",
+          "packages": [
+            {
+              "platform": "windows",
+              "url": "https://github.com/Tomas-Arthur/platypus-catalog/releases/download/robbery-101-v0.27.0/robbery-101-0.27.0-windows.zip",
+              "sha256": "c37f5f7e1ed462e79b1236b5c588993bc6a5f02cadf03989a1d56fea93104490",
+              "size": 85121213,
+              "exe": "Robbery101.exe",
+              "args": ""
+            },
+            {
+              "platform": "linux",
+              "url": "https://github.com/Tomas-Arthur/platypus-catalog/releases/download/robbery-101-v0.27.0/robbery-101-0.27.0-linux.zip",
+              "sha256": "3d6f3ca3e1543083070cc40d6a1ec13cade7167598ce9ff096e454023e660cb7",
+              "size": 74284530,
+              "exe": "Robbery101.x86_64",
+              "args": ""
+            }
+          ]
+        },
+        {
           "version": "0.26.0",
           "date": "2026-12-26T16:33:57.6628139+00:00",
           "notes": "Fenêtres : force une fenêtre du rez-de-chaussée (E maintenu) puis enjambe-la. Un garde qui la voit ouverte vient voir.\nGadgets : brouilleur, leurre et pince font 3 utilisations par mission et se rechargent à la planque.\nLes gardes ouvrent les portes au lieu d'y rester bloqués.\nBureaux : un passage libre entre les meubles.\nGrille d'aération : maintenir pour dévisser, relâcher avant que ça glisse.\nTuto complété : vitesse (molette), porter un garde, préparer une mission.\nLe tableau des missions est retiré : tout se choisit sur la table à plans.\nChanger de tenue ou de pseudo dans les options s'applique tout de suite.\n",
