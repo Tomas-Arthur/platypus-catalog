@@ -12,6 +12,29 @@
       "audience": [],
       "releases": [
         {
+          "version": "0.25.1",
+          "date": "2026-12-26T14:03:10.99129+00:00",
+          "notes": "Corrigé : après une mission, la table n'affichait plus le choix des entrées et sorties (on ne pouvait plus relancer de mission).\nLe panneau « Entraînement » au-dessus de la salle d'essai des gadgets est retiré.\n",
+          "packages": [
+            {
+              "platform": "windows",
+              "url": "https://github.com/Tomas-Arthur/platypus-catalog/releases/download/robbery-101-v0.25.1/robbery-101-0.25.1-windows.zip",
+              "sha256": "f61b97e22f1c5a5371d73d09c757738fd037e154fa4d11cba07986bd02ba82e0",
+              "size": 84976004,
+              "exe": "Robbery101.exe",
+              "args": ""
+            },
+            {
+              "platform": "linux",
+              "url": "https://github.com/Tomas-Arthur/platypus-catalog/releases/download/robbery-101-v0.25.1/robbery-101-0.25.1-linux.zip",
+              "sha256": "165037d318134fe558030770c20c4caa6844fe07f883d75344359d77f596df6d",
+              "size": 74139307,
+              "exe": "Robbery101.x86_64",
+              "args": ""
+            }
+          ]
+        },
+        {
           "version": "0.25.0",
           "date": "2026-12-25T15:52:34.4015003+00:00",
           "notes": "Salle d'essai des gadgets à gauche du départ : tous les gadgets gratuits pour s'entraîner.\nLunettes : vision nocturne et infrarouge (gardes à travers les murs, lasers cachés), traces de pas, nuits plus noires.\nGadget visible dans la main, couleurs différentes si deux voleurs ont la même tenue.\nNouveau modèle de caméra, lampes plus belles, la lumière ne passe plus à travers les murs, option Ombres précises / rapides.\nCorrigé : déplacements de travers après le parcours, texte coupé sur la table.\n",
