@@ -12,6 +12,29 @@
       "audience": [],
       "releases": [
         {
+          "version": "0.26.0",
+          "date": "2026-12-26T16:33:57.6628139+00:00",
+          "notes": "Fenêtres : force une fenêtre du rez-de-chaussée (E maintenu) puis enjambe-la. Un garde qui la voit ouverte vient voir.\nGadgets : brouilleur, leurre et pince font 3 utilisations par mission et se rechargent à la planque.\nLes gardes ouvrent les portes au lieu d'y rester bloqués.\nBureaux : un passage libre entre les meubles.\nGrille d'aération : maintenir pour dévisser, relâcher avant que ça glisse.\nTuto complété : vitesse (molette), porter un garde, préparer une mission.\nLe tableau des missions est retiré : tout se choisit sur la table à plans.\nChanger de tenue ou de pseudo dans les options s'applique tout de suite.\n",
+          "packages": [
+            {
+              "platform": "windows",
+              "url": "https://github.com/Tomas-Arthur/platypus-catalog/releases/download/robbery-101-v0.26.0/robbery-101-0.26.0-windows.zip",
+              "sha256": "27c4a805da8ba84aa0521c274367bb0d8fcd01ebddaa395b5a881a3fef666241",
+              "size": 84987040,
+              "exe": "Robbery101.exe",
+              "args": ""
+            },
+            {
+              "platform": "linux",
+              "url": "https://github.com/Tomas-Arthur/platypus-catalog/releases/download/robbery-101-v0.26.0/robbery-101-0.26.0-linux.zip",
+              "sha256": "7bd7ddfe0aa092947c45af36e0fc1993e2940c44b01f92d7e3dca8c46fe1d7d0",
+              "size": 74150362,
+              "exe": "Robbery101.x86_64",
+              "args": ""
+            }
+          ]
+        },
+        {
           "version": "0.25.1",
           "date": "2026-12-26T14:03:10.99129+00:00",
           "notes": "Corrigé : après une mission, la table n'affichait plus le choix des entrées et sorties (on ne pouvait plus relancer de mission).\nLe panneau « Entraînement » au-dessus de la salle d'essai des gadgets est retiré.\n",
