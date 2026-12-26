@@ -12,6 +12,29 @@
       "audience": [],
       "releases": [
         {
+          "version": "0.28.0",
+          "date": "2026-12-26T22:20:44.8436952+00:00",
+          "notes": "Un quartier autour des niveaux : trottoir, rue, réverbères, arbres et immeubles aux fenêtres éclairées.\nOn ne peut pas aller au-delà du trottoir d'en face.\n",
+          "packages": [
+            {
+              "platform": "windows",
+              "url": "https://github.com/Tomas-Arthur/platypus-catalog/releases/download/robbery-101-v0.28.0/robbery-101-0.28.0-windows.zip",
+              "sha256": "e7b085f4cf5bf3042627e0e75daad229b805d4b713c0cfa7e924459632a64e09",
+              "size": 85125757,
+              "exe": "Robbery101.exe",
+              "args": ""
+            },
+            {
+              "platform": "linux",
+              "url": "https://github.com/Tomas-Arthur/platypus-catalog/releases/download/robbery-101-v0.28.0/robbery-101-0.28.0-linux.zip",
+              "sha256": "6c3f741d022bae176259989d550bb655a00975356799306f04e8bccd70192b75",
+              "size": 74289078,
+              "exe": "Robbery101.x86_64",
+              "args": ""
+            }
+          ]
+        },
+        {
           "version": "0.27.0",
           "date": "2026-12-26T21:44:04.6562055+00:00",
           "notes": "Tutoriel lisible : une seule étape à la fois, en haut de l'écran ([H] la cache).\nGarages : vraie porte de garage qui s'ouvre (E maintenu) et voiture garée avec de la place autour.\nMoins de gardes dans les premiers niveaux.\nNouveaux mini-jeux : « main sûre » pour les goupilles, « cliquet en rythme » pour les aérations.\nCrochetage redessiné : on voit la goupille et le crochet.\nCoffres et objectifs avec les nouveaux modèles (coffre-fort qui s'ouvre, trésors selon le lieu).\nGadgets mieux placés en main et sur le front.\nMagasin : un seul comptoir.\nViser avec le brouilleur, le leurre et la pince : un appui met en joue, clic gauche tire, clic droit annule.\n",
