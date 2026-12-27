@@ -12,6 +12,29 @@
       "audience": [],
       "releases": [
         {
+          "version": "0.29.0",
+          "date": "2026-12-27T17:17:21.7919456+00:00",
+          "notes": "Prison : un garde qui t'attrape t'emmène en cellule (Espace pour te débattre). Un coéquipier peut te libérer ou assommer le garde qui te porte ; seul, crochète la serrure. Gadgets et butin confisqués à l'armurerie. Tout le monde en prison = mission perdue.\nGrille d'aération : [E] maintenu = sans bruit, [F] = coup de pied bruyant.\nGadgets en main redessinés, on peut faire le tour des meubles au milieu des salles, cadre du crochetage centré.\n",
+          "packages": [
+            {
+              "platform": "windows",
+              "url": "https://github.com/Tomas-Arthur/platypus-catalog/releases/download/robbery-101-v0.29.0/robbery-101-0.29.0-windows.zip",
+              "sha256": "883e3257c80f348ed0b0177857cd5e6cf045e6b3421cb67a8ee7deb70908aa1c",
+              "size": 85230780,
+              "exe": "Robbery101.exe",
+              "args": ""
+            },
+            {
+              "platform": "linux",
+              "url": "https://github.com/Tomas-Arthur/platypus-catalog/releases/download/robbery-101-v0.29.0/robbery-101-0.29.0-linux.zip",
+              "sha256": "4b2d300a3411530e5f4883263a6c58ef14118d9ab966620a0a619b59eb724e53",
+              "size": 74394099,
+              "exe": "Robbery101.x86_64",
+              "args": ""
+            }
+          ]
+        },
+        {
           "version": "0.28.0",
           "date": "2026-12-26T22:20:44.8436952+00:00",
           "notes": "Un quartier autour des niveaux : trottoir, rue, réverbères, arbres et immeubles aux fenêtres éclairées.\nOn ne peut pas aller au-delà du trottoir d'en face.\n",
